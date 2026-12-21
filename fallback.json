@@ -1,0 +1,914 @@
+[
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Baréin",
+    "kind": "Clasificación sprint",
+    "at": "2027-03-12T15:30:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/bahrain",
+    "id": "f1-0",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Baréin",
+    "kind": "Sprint",
+    "at": "2027-03-13T12:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/bahrain",
+    "id": "f1-1",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Baréin",
+    "kind": "Clasificación",
+    "at": "2027-03-13T16:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/bahrain",
+    "id": "f1-2",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Baréin",
+    "kind": "Carrera",
+    "at": "2027-03-14T15:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/bahrain",
+    "id": "f1-3",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Baréin",
+    "kind": "Clasificación sprint",
+    "at": "2027-04-02T05:30:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/bahrain",
+    "id": "f1-4",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Baréin",
+    "kind": "Sprint",
+    "at": "2027-04-03T01:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/bahrain",
+    "id": "f1-5",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Baréin",
+    "kind": "Clasificación",
+    "at": "2027-04-03T05:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/bahrain",
+    "id": "f1-6",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Baréin",
+    "kind": "Carrera",
+    "at": "2027-04-04T05:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/bahrain",
+    "id": "f1-7",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Baréin",
+    "kind": "Clasificación sprint",
+    "at": "2027-04-09T06:30:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/bahrain",
+    "id": "f1-8",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Baréin",
+    "kind": "Sprint",
+    "at": "2027-04-10T02:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/bahrain",
+    "id": "f1-9",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Baréin",
+    "kind": "Clasificación",
+    "at": "2027-04-10T06:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/bahrain",
+    "id": "f1-10",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Baréin",
+    "kind": "Carrera",
+    "at": "2027-04-11T06:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/bahrain",
+    "id": "f1-11",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Canadá",
+    "kind": "Clasificación sprint",
+    "at": "2027-05-21T20:30:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/canada",
+    "id": "f1-12",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Canadá",
+    "kind": "Sprint",
+    "at": "2027-05-22T16:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/canada",
+    "id": "f1-13",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Canadá",
+    "kind": "Clasificación",
+    "at": "2027-05-22T20:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/canada",
+    "id": "f1-14",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Canadá",
+    "kind": "Carrera",
+    "at": "2027-05-23T19:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/canada",
+    "id": "f1-15",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Canadá",
+    "kind": "Clasificación sprint",
+    "at": "2027-06-04T14:30:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/canada",
+    "id": "f1-16",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Canadá",
+    "kind": "Sprint",
+    "at": "2027-06-05T10:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/canada",
+    "id": "f1-17",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Canadá",
+    "kind": "Clasificación",
+    "at": "2027-06-05T14:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/canada",
+    "id": "f1-18",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Canadá",
+    "kind": "Carrera",
+    "at": "2027-06-06T13:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/canada",
+    "id": "f1-19",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Canadá",
+    "kind": "Clasificación sprint",
+    "at": "2027-07-02T15:30:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/canada",
+    "id": "f1-20",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Canadá",
+    "kind": "Sprint",
+    "at": "2027-07-03T11:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/canada",
+    "id": "f1-21",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Canadá",
+    "kind": "Clasificación",
+    "at": "2027-07-03T15:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/canada",
+    "id": "f1-22",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Canadá",
+    "kind": "Carrera",
+    "at": "2027-07-04T14:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/canada",
+    "id": "f1-23",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Italia",
+    "kind": "Clasificación sprint",
+    "at": "2027-09-03T14:30:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/italy",
+    "id": "f1-24",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Italia",
+    "kind": "Sprint",
+    "at": "2027-09-04T10:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/italy",
+    "id": "f1-25",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Italia",
+    "kind": "Clasificación",
+    "at": "2027-09-04T14:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/italy",
+    "id": "f1-26",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Italia",
+    "kind": "Carrera",
+    "at": "2027-09-05T13:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/italy",
+    "id": "f1-27",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Italia",
+    "kind": "Clasificación sprint",
+    "at": "2027-11-05T18:30:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/italy",
+    "id": "f1-28",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Italia",
+    "kind": "Sprint",
+    "at": "2027-11-06T14:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/italy",
+    "id": "f1-29",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Italia",
+    "kind": "Clasificación",
+    "at": "2027-11-06T18:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/italy",
+    "id": "f1-30",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Italia",
+    "kind": "Carrera",
+    "at": "2027-11-07T17:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/italy",
+    "id": "f1-31",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Italia",
+    "kind": "Clasificación sprint",
+    "at": "2027-12-03T17:30:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/italy",
+    "id": "f1-32",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Italia",
+    "kind": "Sprint",
+    "at": "2027-12-04T14:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/italy",
+    "id": "f1-33",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Italia",
+    "kind": "Clasificación",
+    "at": "2027-12-04T18:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/italy",
+    "id": "f1-34",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Italia",
+    "kind": "Carrera",
+    "at": "2027-12-05T16:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/italy",
+    "id": "f1-35",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Italia",
+    "kind": "Clasificación sprint",
+    "at": "2027-12-10T13:30:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/italy",
+    "id": "f1-36",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Italia",
+    "kind": "Sprint",
+    "at": "2027-12-11T10:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/italy",
+    "id": "f1-37",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Italia",
+    "kind": "Clasificación",
+    "at": "2027-12-11T14:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/italy",
+    "id": "f1-38",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Italia",
+    "kind": "Carrera",
+    "at": "2027-12-12T13:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/italy",
+    "id": "f1-39",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Arabia Saudí",
+    "kind": "Clasificación",
+    "at": "2027-03-20T17:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/saudi-arabia",
+    "id": "f1-40",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Arabia Saudí",
+    "kind": "Carrera",
+    "at": "2027-03-21T18:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/saudi-arabia",
+    "id": "f1-41",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Arabia Saudí",
+    "kind": "Clasificación",
+    "at": "2027-04-17T08:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/saudi-arabia",
+    "id": "f1-42",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Arabia Saudí",
+    "kind": "Carrera",
+    "at": "2027-04-18T07:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/saudi-arabia",
+    "id": "f1-43",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Arabia Saudí",
+    "kind": "Clasificación",
+    "at": "2027-05-01T20:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/saudi-arabia",
+    "id": "f1-44",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Arabia Saudí",
+    "kind": "Carrera",
+    "at": "2027-05-02T20:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/saudi-arabia",
+    "id": "f1-45",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Arabia Saudí",
+    "kind": "Clasificación",
+    "at": "2027-06-19T15:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/saudi-arabia",
+    "id": "f1-46",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Arabia Saudí",
+    "kind": "Carrera",
+    "at": "2027-06-20T14:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/saudi-arabia",
+    "id": "f1-47",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Austria",
+    "kind": "Clasificación",
+    "at": "2027-07-10T14:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/austria",
+    "id": "f1-48",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Austria",
+    "kind": "Carrera",
+    "at": "2027-07-11T13:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/austria",
+    "id": "f1-49",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Austria",
+    "kind": "Clasificación",
+    "at": "2027-07-24T14:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/austria",
+    "id": "f1-50",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Austria",
+    "kind": "Carrera",
+    "at": "2027-07-25T13:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/austria",
+    "id": "f1-51",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Austria",
+    "kind": "Clasificación",
+    "at": "2027-07-31T14:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/austria",
+    "id": "f1-52",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Austria",
+    "kind": "Carrera",
+    "at": "2027-08-01T13:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/austria",
+    "id": "f1-53",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Austria",
+    "kind": "Clasificación",
+    "at": "2027-09-11T14:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/austria",
+    "id": "f1-54",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Austria",
+    "kind": "Carrera",
+    "at": "2027-09-12T13:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/austria",
+    "id": "f1-55",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Azerbaiyán",
+    "kind": "Clasificación",
+    "at": "2027-09-25T12:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/azerbaijan",
+    "id": "f1-56",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Azerbaiyán",
+    "kind": "Carrera",
+    "at": "2027-09-26T11:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/azerbaijan",
+    "id": "f1-57",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Azerbaiyán",
+    "kind": "Clasificación",
+    "at": "2027-10-02T13:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/azerbaijan",
+    "id": "f1-58",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Azerbaiyán",
+    "kind": "Carrera",
+    "at": "2027-10-03T12:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/azerbaijan",
+    "id": "f1-59",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Azerbaiyán",
+    "kind": "Clasificación",
+    "at": "2027-10-09T13:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/azerbaijan",
+    "id": "f1-60",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Azerbaiyán",
+    "kind": "Carrera",
+    "at": "2027-10-10T12:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/azerbaijan",
+    "id": "f1-61",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Azerbaiyán",
+    "kind": "Clasificación",
+    "at": "2027-10-23T21:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/azerbaijan",
+    "id": "f1-62",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Azerbaiyán",
+    "kind": "Carrera",
+    "at": "2027-10-24T20:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/azerbaijan",
+    "id": "f1-63",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Ciudad de México",
+    "kind": "Clasificación",
+    "at": "2027-10-30T21:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/mexico",
+    "id": "f1-64",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Ciudad de México",
+    "kind": "Carrera",
+    "at": "2027-10-31T20:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/mexico",
+    "id": "f1-65",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Ciudad de México",
+    "kind": "Clasificación",
+    "at": "2027-11-20T04:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/mexico",
+    "id": "f1-66",
+    "league": "Fórmula 1"
+  },
+  {
+    "sport": "f1",
+    "name": "Gran Premio de Ciudad de México",
+    "kind": "Carrera",
+    "at": "2027-11-21T04:00:00Z",
+    "source": "https://www.formula1.com/es-ES/racing/2027/mexico",
+    "id": "f1-67",
+    "league": "Fórmula 1"
+  },
+  {
+    "id": "rm-2026-12-20",
+    "sport": "madrid",
+    "home": "Deportivo",
+    "away": "Real Madrid",
+    "name": "Deportivo – Real Madrid",
+    "day": "2026-12-20",
+    "at": "2026-12-20T20:00:00Z",
+    "league": "LaLiga",
+    "source": "https://www.realmadrid.com/es-ES/news/football/first-team/latest-news/horarios-de-la-17a-jornada-de-liga-18-12-2026",
+    "provisional": false
+  },
+  {
+    "id": "rm-2027-01-03",
+    "sport": "madrid",
+    "home": "Real Madrid",
+    "away": "Getafe",
+    "name": "Real Madrid – Getafe",
+    "day": "2027-01-03",
+    "at": "2027-01-03T15:15:00Z",
+    "league": "LaLiga",
+    "source": "https://www.realmadrid.com/es-ES/news/football/first-team/latest-news/horarios-de-la-17a-jornada-de-liga-18-12-2026",
+    "provisional": false
+  },
+  {
+    "id": "rm-2027-01-06",
+    "sport": "madrid",
+    "home": "Europa",
+    "away": "Real Madrid",
+    "name": "Europa – Real Madrid",
+    "day": "2027-01-06",
+    "at": null,
+    "league": "Copa del Rey",
+    "source": "https://www.realmadrid.com/es-ES/news/football/first-team/latest-news/horarios-de-la-17a-jornada-de-liga-18-12-2026",
+    "provisional": true
+  },
+  {
+    "id": "rm-2027-01-09",
+    "sport": "madrid",
+    "home": "Real Madrid",
+    "away": "Levante",
+    "name": "Real Madrid – Levante",
+    "day": "2027-01-09",
+    "at": "2027-01-09T20:00:00Z",
+    "league": "LaLiga",
+    "source": "https://www.realmadrid.com/es-ES/news/football/first-team/latest-news/horarios-de-la-17a-jornada-de-liga-18-12-2026",
+    "provisional": false
+  },
+  {
+    "id": "rm-2027-01-17",
+    "sport": "madrid",
+    "home": "Málaga",
+    "away": "Real Madrid",
+    "name": "Málaga – Real Madrid",
+    "day": "2027-01-17",
+    "at": null,
+    "league": "LaLiga",
+    "source": "https://www.realmadrid.com/es-ES/news/football/first-team/latest-news/horarios-de-la-17a-jornada-de-liga-18-12-2026",
+    "provisional": true
+  },
+  {
+    "id": "rm-2027-01-19",
+    "sport": "madrid",
+    "home": "Real Madrid",
+    "away": "LASK",
+    "name": "Real Madrid – LASK",
+    "day": "2027-01-19",
+    "at": "2027-01-19T20:00:00Z",
+    "league": "Champions League",
+    "source": "https://www.realmadrid.com/es-ES/news/football/first-team/latest-news/horarios-de-la-17a-jornada-de-liga-18-12-2026",
+    "provisional": false
+  },
+  {
+    "id": "rm-2027-01-24",
+    "sport": "madrid",
+    "home": "Real Madrid",
+    "away": "Real Betis",
+    "name": "Real Madrid – Real Betis",
+    "day": "2027-01-24",
+    "at": null,
+    "league": "LaLiga",
+    "source": "https://www.realmadrid.com/es-ES/news/football/first-team/latest-news/horarios-de-la-17a-jornada-de-liga-18-12-2026",
+    "provisional": true
+  },
+  {
+    "id": "rm-2027-01-27",
+    "sport": "madrid",
+    "home": "Shakhtar Donetsk",
+    "away": "Real Madrid",
+    "name": "Shakhtar Donetsk – Real Madrid",
+    "day": "2027-01-27",
+    "at": "2027-01-27T20:00:00Z",
+    "league": "Champions League",
+    "source": "https://www.realmadrid.com/es-ES/news/football/first-team/latest-news/horarios-de-la-17a-jornada-de-liga-18-12-2026",
+    "provisional": false
+  },
+  {
+    "id": "rm-2027-01-31",
+    "sport": "madrid",
+    "home": "Rayo Vallecano",
+    "away": "Real Madrid",
+    "name": "Rayo Vallecano – Real Madrid",
+    "day": "2027-01-31",
+    "at": null,
+    "league": "LaLiga",
+    "source": "https://www.realmadrid.com/es-ES/news/football/first-team/latest-news/horarios-de-la-17a-jornada-de-liga-18-12-2026",
+    "provisional": true
+  },
+  {
+    "id": "lad-2027-03-21",
+    "sport": "dodgers",
+    "home": "LA Dodgers",
+    "away": "LA Angels",
+    "name": "LA Dodgers – LA Angels",
+    "day": "2027-03-21",
+    "at": null,
+    "league": "MLB",
+    "source": "https://www.mlb.com/press-release/dodgers-announce-2027-schedule",
+    "provisional": true
+  },
+  {
+    "id": "lad-2027-03-25",
+    "sport": "dodgers",
+    "home": "LA Dodgers",
+    "away": "Atlanta Braves",
+    "name": "LA Dodgers – Atlanta Braves",
+    "day": "2027-03-25",
+    "at": null,
+    "league": "MLB",
+    "source": "https://www.mlb.com/press-release/dodgers-announce-2027-schedule",
+    "provisional": true
+  },
+  {
+    "id": "lad-2027-03-27",
+    "sport": "dodgers",
+    "home": "LA Dodgers",
+    "away": "Atlanta Braves",
+    "name": "LA Dodgers – Atlanta Braves",
+    "day": "2027-03-27",
+    "at": null,
+    "league": "MLB",
+    "source": "https://www.mlb.com/press-release/dodgers-announce-2027-schedule",
+    "provisional": true
+  },
+  {
+    "id": "lad-2027-03-28",
+    "sport": "dodgers",
+    "home": "LA Dodgers",
+    "away": "Atlanta Braves",
+    "name": "LA Dodgers – Atlanta Braves",
+    "day": "2027-03-28",
+    "at": null,
+    "league": "MLB",
+    "source": "https://www.mlb.com/press-release/dodgers-announce-2027-schedule",
+    "provisional": true
+  },
+  {
+    "id": "lad-2027-03-29",
+    "sport": "dodgers",
+    "home": "LA Dodgers",
+    "away": "Minnesota Twins",
+    "name": "LA Dodgers – Minnesota Twins",
+    "day": "2027-03-29",
+    "at": null,
+    "league": "MLB",
+    "source": "https://www.mlb.com/press-release/dodgers-announce-2027-schedule",
+    "provisional": true
+  },
+  {
+    "id": "lad-2027-03-30",
+    "sport": "dodgers",
+    "home": "LA Dodgers",
+    "away": "Minnesota Twins",
+    "name": "LA Dodgers – Minnesota Twins",
+    "day": "2027-03-30",
+    "at": null,
+    "league": "MLB",
+    "source": "https://www.mlb.com/press-release/dodgers-announce-2027-schedule",
+    "provisional": true
+  },
+  {
+    "id": "lad-2027-03-31",
+    "sport": "dodgers",
+    "home": "LA Dodgers",
+    "away": "Minnesota Twins",
+    "name": "LA Dodgers – Minnesota Twins",
+    "day": "2027-03-31",
+    "at": null,
+    "league": "MLB",
+    "source": "https://www.mlb.com/press-release/dodgers-announce-2027-schedule",
+    "provisional": true
+  },
+  {
+    "id": "lad-2027-04-15",
+    "sport": "dodgers",
+    "home": "LA Dodgers",
+    "away": "Colorado Rockies",
+    "name": "LA Dodgers – Colorado Rockies",
+    "day": "2027-04-15",
+    "at": null,
+    "league": "MLB",
+    "source": "https://www.mlb.com/press-release/dodgers-announce-2027-schedule",
+    "provisional": true
+  },
+  {
+    "id": "lad-2027-08-27",
+    "sport": "dodgers",
+    "home": "LA Dodgers",
+    "away": "New York Yankees",
+    "name": "LA Dodgers – New York Yankees",
+    "day": "2027-08-27",
+    "at": null,
+    "league": "MLB",
+    "source": "https://www.mlb.com/press-release/dodgers-announce-2027-schedule",
+    "provisional": true
+  },
+  {
+    "id": "lad-2027-08-28",
+    "sport": "dodgers",
+    "home": "LA Dodgers",
+    "away": "New York Yankees",
+    "name": "LA Dodgers – New York Yankees",
+    "day": "2027-08-28",
+    "at": null,
+    "league": "MLB",
+    "source": "https://www.mlb.com/press-release/dodgers-announce-2027-schedule",
+    "provisional": true
+  },
+  {
+    "id": "lad-2027-08-29",
+    "sport": "dodgers",
+    "home": "LA Dodgers",
+    "away": "New York Yankees",
+    "name": "LA Dodgers – New York Yankees",
+    "day": "2027-08-29",
+    "at": null,
+    "league": "MLB",
+    "source": "https://www.mlb.com/press-release/dodgers-announce-2027-schedule",
+    "provisional": true
+  },
+  {
+    "id": "lad-2027-09-13",
+    "sport": "dodgers",
+    "home": "LA Dodgers",
+    "away": "Toronto Blue Jays",
+    "name": "LA Dodgers – Toronto Blue Jays",
+    "day": "2027-09-13",
+    "at": null,
+    "league": "MLB",
+    "source": "https://www.mlb.com/press-release/dodgers-announce-2027-schedule",
+    "provisional": true
+  },
+  {
+    "id": "lad-2027-09-14",
+    "sport": "dodgers",
+    "home": "LA Dodgers",
+    "away": "Toronto Blue Jays",
+    "name": "LA Dodgers – Toronto Blue Jays",
+    "day": "2027-09-14",
+    "at": null,
+    "league": "MLB",
+    "source": "https://www.mlb.com/press-release/dodgers-announce-2027-schedule",
+    "provisional": true
+  },
+  {
+    "id": "lad-2027-09-15",
+    "sport": "dodgers",
+    "home": "LA Dodgers",
+    "away": "Toronto Blue Jays",
+    "name": "LA Dodgers – Toronto Blue Jays",
+    "day": "2027-09-15",
+    "at": null,
+    "league": "MLB",
+    "source": "https://www.mlb.com/press-release/dodgers-announce-2027-schedule",
+    "provisional": true
+  },
+  {
+    "id": "spain-2050900",
+    "sport": "spain",
+    "name": "España – Francia",
+    "home": "España",
+    "away": "Francia",
+    "league": "Nations League",
+    "at": "2027-03-25T19:45:00Z",
+    "status": "scheduled",
+    "score": null,
+    "source": "https://es.uefa.com/uefanationsleague/match/2050900--spain-vs-france/"
+  },
+  {
+    "id": "spain-2050897",
+    "sport": "spain",
+    "name": "Francia – España",
+    "home": "Francia",
+    "away": "España",
+    "league": "Nations League",
+    "at": "2027-03-28T18:45:00Z",
+    "status": "scheduled",
+    "score": null,
+    "source": "https://es.uefa.com/uefanationsleague/match/2050897--france-vs-spain/"
+  }
+]

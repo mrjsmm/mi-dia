@@ -1,0 +1,9 @@
+MI DÍA — versión para GitHub Pages
+
+1. Descomprime este ZIP. En un repositorio público, sube directamente TODOS los archivos de esta carpeta, no la carpeta contenedora.
+2. En Settings > Pages, Source: Deploy from a branch, Branch: main, / (root). Guarda.
+3. Abre el enlace de GitHub Pages. En iPhone, desde Safari: Compartir > Añadir a pantalla de inicio.
+4. Si tienes datos en la versión anterior, pulsa Copia > Descargar copia. En la nueva app, Copia > Importar copia. Guarda ese JSON en privado: NO lo subas a GitHub.
+5. Cada navegador conserva tus datos localmente. No hay sincronización automática entre dispositivos. No se envían a ningún servidor. Utiliza copias para trasladarlos.
+6. Los calendarios deportivos intentan consultar fuentes públicas directamente desde el navegador. Si una fuente no permite esa consulta, se muestra el calendario guardado cuando está disponible y los enlaces a las fuentes. Los marcadores en directo no se garantizan.
+7. No se incluyen inversiones ni datos personales de ejemplo. La aplicación no requiere una cuenta de ChatGPT, ni claves API, ni servicios de pago. GitHub Pages tiene sus propias condiciones y límites. La primera visita necesita conexión; después, la agenda funciona sin conexión si el navegador conserva la copia local.
